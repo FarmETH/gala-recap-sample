@@ -1,0 +1,19 @@
+record_in_tc,record_out_tc,in_s,out_s,dur_s,source,source_ref,source_in_s,speed,section,note
+01:00:00:00,01:00:07:13,0.00,7.52,7.52,mixkit-41375.mp4,https://mixkit.co/ (clip id 41375),0.00,90%,1 Establishing,"City at dusk, aerial"
+01:00:07:13,01:00:12:05,7.52,12.20,4.68,mixkit-36926.mp4,https://mixkit.co/ (clip id 36926),0.30,80%,2 Arrival,"Speaker walks to the lights, theatre stage"
+01:00:12:05,01:00:15:23,12.20,15.92,3.72,mixkit-13192.mp4,https://mixkit.co/ (clip id 13192),3.00,100%,2 Arrival,"Full hall, hands raised"
+01:00:15:23,01:00:18:19,15.92,18.76,2.84,mixkit-37044.mp4,https://mixkit.co/ (clip id 37044),1.00,80%,2 Arrival,"Host from behind, facing the room"
+01:00:18:19,01:00:22:12,18.76,22.48,3.72,mixkit-37043.mp4,https://mixkit.co/ (clip id 37043),0.50,80%,2 Arrival,Two hosts from behind
+01:00:22:12,01:00:26:06,22.48,26.24,3.76,mixkit-36791.mp4,https://mixkit.co/ (clip id 36791),4.00,85%,3 Speeches,"Speaker, arms up (music lifts)"
+01:00:26:06,01:00:29:02,26.24,29.08,2.84,mixkit-5953.mp4,https://mixkit.co/ (clip id 5953),4.00,90%,3 Speeches,Audience laughing and clapping
+01:00:29:02,01:00:31:22,29.08,31.88,2.80,mixkit-36785.mp4,https://mixkit.co/ (clip id 36785),2.00,85%,3 Speeches,"Speaker reads her notes, backlit"
+01:00:31:22,01:00:34:17,31.88,34.68,2.80,mixkit-37036.mp4,https://mixkit.co/ (clip id 37036),4.00,85%,3 Speeches,"Speaker in profile, headset mic"
+01:00:34:17,01:00:38:11,34.68,38.44,3.76,mixkit-13194.mp4,https://mixkit.co/ (clip id 13194),1.00,85%,3 Speeches,Speaker with handheld mic
+01:00:38:11,01:00:41:06,38.44,41.24,2.80,mixkit-37045.mp4,https://mixkit.co/ (clip id 37045),2.00,85%,3 Speeches,"Speaker, headset mic, mid shot"
+01:00:41:06,01:00:45:00,41.24,45.00,3.76,mixkit-37048.mp4,https://mixkit.co/ (clip id 37048),2.00,85%,3 Speeches,"Speaker on a stool, conversation"
+01:00:45:00,01:00:48:19,45.00,48.76,3.76,mixkit-15717.mp4,https://mixkit.co/ (clip id 15717),1.50,75%,4 Peak,Handshake on stage
+01:00:48:19,01:00:52:12,48.76,52.48,3.72,mixkit-22053.mp4,https://mixkit.co/ (clip id 22053),8.00,100%,4 Peak,"Crowd on its feet, applause"
+01:00:52:12,01:00:56:06,52.48,56.24,3.76,mixkit-37013.mp4,https://mixkit.co/ (clip id 37013),2.00,100%,4 Peak,"Confetti, arms open (strongest phrase)"
+01:00:56:06,01:01:00:00,56.24,60.00,3.76,mixkit-5953.mp4,https://mixkit.co/ (clip id 5953),14.00,90%,4 Peak,"Smiling audience, applause"
+01:01:00:00,01:01:04:17,60.00,64.68,4.68,mixkit-36788.mp4,https://mixkit.co/ (clip id 36788),13.50,85%,5 Close,"Host from behind, arms open to the room"
+01:01:04:17,01:01:12:00,64.68,72.00,7.32,mixkit-41375.mp4,https://mixkit.co/ (clip id 41375),7.75,85%,5 Close,"City at night, end card"

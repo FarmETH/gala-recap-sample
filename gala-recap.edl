@@ -1,0 +1,102 @@
+TITLE: GALA DE LA RELEVE 2026 - RECAP SAMPLE
+FCM: NON-DROP FRAME
+
+001  MX41375  V     C        00:00:00:00 00:00:06:19 01:00:00:00 01:00:07:13
+M2   MX41375        022.5                00:00:00:00
+* FROM CLIP NAME: mixkit-41375.mp4
+* COMMENT: 1 Establishing - City at dusk, aerial - speed 90%
+
+002  MX41375  V     C        00:00:06:19 00:00:06:19 01:00:07:13 01:00:07:13
+002  MX36926  V     D    020 00:00:00:07 00:00:04:01 01:00:07:13 01:00:12:05
+M2   MX36926        020.0                00:00:00:07
+* FROM CLIP NAME: mixkit-36926.mp4
+* COMMENT: 2 Arrival - Speaker walks to the lights, theatre stage - speed 80%
+
+003  MX13192  V     C        00:00:02:22 00:00:06:15 01:00:12:05 01:00:15:23
+* FROM CLIP NAME: mixkit-13192.mp4
+* COMMENT: 2 Arrival - Full hall, hands raised
+
+004  MX37044  V     C        00:00:01:00 00:00:03:07 01:00:15:23 01:00:18:19
+M2   MX37044        020.0                00:00:01:00
+* FROM CLIP NAME: mixkit-37044.mp4
+* COMMENT: 2 Arrival - Host from behind, facing the room - speed 80%
+
+005  MX37043  V     C        00:00:00:12 00:00:03:11 01:00:18:19 01:00:22:12
+M2   MX37043        020.0                00:00:00:12
+* FROM CLIP NAME: mixkit-37043.mp4
+* COMMENT: 2 Arrival - Two hosts from behind - speed 80%
+
+006  MX36791  V     C        00:00:04:00 00:00:07:05 01:00:22:12 01:00:26:06
+M2   MX36791        021.2                00:00:04:00
+* FROM CLIP NAME: mixkit-36791.mp4
+* COMMENT: 3 Speeches - Speaker, arms up (music lifts) - speed 85%
+
+007  MX5953   V     C        00:00:04:00 00:00:06:14 01:00:26:06 01:00:29:02
+M2   MX5953         022.5                00:00:04:00
+* FROM CLIP NAME: mixkit-5953.mp4
+* COMMENT: 3 Speeches - Audience laughing and clapping - speed 90%
+
+008  MX36785  V     C        00:00:02:00 00:00:04:10 01:00:29:02 01:00:31:22
+M2   MX36785        021.2                00:00:02:00
+* FROM CLIP NAME: mixkit-36785.mp4
+* COMMENT: 3 Speeches - Speaker reads her notes, backlit - speed 85%
+
+009  MX37036  V     C        00:00:04:00 00:00:06:10 01:00:31:22 01:00:34:17
+M2   MX37036        021.2                00:00:04:00
+* FROM CLIP NAME: mixkit-37036.mp4
+* COMMENT: 3 Speeches - Speaker in profile, headset mic - speed 85%
+
+010  MX13194  V     C        00:00:01:00 00:00:04:05 01:00:34:17 01:00:38:11
+M2   MX13194        021.2                00:00:01:00
+* FROM CLIP NAME: mixkit-13194.mp4
+* COMMENT: 3 Speeches - Speaker with handheld mic - speed 85%
+
+011  MX37045  V     C        00:00:02:00 00:00:04:10 01:00:38:11 01:00:41:06
+M2   MX37045        021.2                00:00:02:00
+* FROM CLIP NAME: mixkit-37045.mp4
+* COMMENT: 3 Speeches - Speaker, headset mic, mid shot - speed 85%
+
+012  MX37048  V     C        00:00:02:00 00:00:05:05 01:00:41:06 01:00:45:00
+M2   MX37048        021.2                00:00:02:00
+* FROM CLIP NAME: mixkit-37048.mp4
+* COMMENT: 3 Speeches - Speaker on a stool, conversation - speed 85%
+
+013  MX15717  V     C        00:00:01:13 00:00:04:08 01:00:45:00 01:00:48:19
+M2   MX15717        018.8                00:00:01:13
+* FROM CLIP NAME: mixkit-15717.mp4
+* COMMENT: 4 Peak - Handshake on stage - speed 75%
+
+014  MX22053  V     C        00:00:07:17 00:00:11:10 01:00:48:19 01:00:52:12
+* FROM CLIP NAME: mixkit-22053.mp4
+* COMMENT: 4 Peak - Crowd on its feet, applause
+
+015  MX37013  V     C        00:00:01:23 00:00:05:17 01:00:52:12 01:00:56:06
+* FROM CLIP NAME: mixkit-37013.mp4
+* COMMENT: 4 Peak - Confetti, arms open (strongest phrase)
+
+016  MX5953   V     C        00:00:14:00 00:00:17:10 01:00:56:06 01:01:00:00
+M2   MX5953         022.5                00:00:14:00
+* FROM CLIP NAME: mixkit-5953.mp4
+* COMMENT: 4 Peak - Smiling audience, applause - speed 90%
+
+017  MX5953   V     C        00:00:17:10 00:00:17:10 01:01:00:00 01:01:00:00
+017  MX36788  V     D    020 00:00:13:13 00:00:17:12 01:01:00:00 01:01:04:17
+M2   MX36788        021.2                00:00:13:13
+* FROM CLIP NAME: mixkit-36788.mp4
+* COMMENT: 5 Close - Host from behind, arms open to the room - speed 85%
+
+018  MX36788  V     C        00:00:17:12 00:00:17:12 01:01:04:17 01:01:04:17
+018  MX41375  V     D    020 00:00:07:11 00:00:13:17 01:01:04:17 01:01:12:00
+M2   MX41375        021.2                00:00:07:11
+* FROM CLIP NAME: mixkit-41375.mp4
+* COMMENT: 5 Close - City at night, end card - speed 85%
+
+* AUDIO: Mixkit track 543 "A New Life" - source 00:00:02:02 to 00:00:39:18, then 00:00:54:10 to 00:01:29:02 (one 15 s phrase removed, 0.3 s crossfade at the splice)
+* CAPTION 01:00:01:15 - 01:00:06:10: Gala de la relève 2026
+* CAPTION 01:00:08:08 - 01:00:11:20: Une soirée pour oser
+* CAPTION 01:00:12:12 - 01:00:15:15: 120 jeunes entrepreneurs
+* CAPTION 01:00:22:22 - 01:00:25:24: Des idées qui prennent vie
+* CAPTION 01:00:35:00 - 01:00:38:04: Écouter. Apprendre. Bâtir.
+* CAPTION 01:00:45:10 - 01:00:48:11: Merci à nos mentors
+* CAPTION 01:00:52:22 - 01:00:55:24: La relève est prête
+* CAPTION 01:01:05:15 - 01:01:10:15: Gala de la relève 2026 — Merci
